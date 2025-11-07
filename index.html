@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CuiZhiyang - 个人主页</title>
+    <style>
+        /* --- 基础样式 --- */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            line-height: 1.7;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 25px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- 头部 --- */
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #eee;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2c3e50;
+        }
+        header p {
+            font-size: 1.1em;
+            color: #555;
+            margin-top: 5px;
+        }
+        header .links {
+            margin-top: 15px;
+        }
+        header .links a {
+            margin: 0 10px;
+            color: #007bff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        header .links a:hover {
+            text-decoration: underline;
+        }
+
+        /* --- 导航 --- */
+        nav {
+            text-align: center;
+            background-color: #f1f3f5;
+            padding: 10px 0;
+            border-radius: 5px;
+            margin-bottom: 25px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #343a40;
+            font-weight: 500;
+            font-size: 1.05em;
+        }
+        nav a:hover {
+            color: #0056b3;
+        }
+
+        /* --- 内容区块 --- */
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            font-size: 1.8em;
+            color: #343a40;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+
+        /* --- 特定区块样式 --- */
+        #about p {
+            font-size: 1.05em;
+        }
+
+        .project-item, .publication-item {
+            margin-bottom: 20px;
+        }
+        .project-item h3, .publication-item h3 {
+            margin-bottom: 5px;
+        }
+        .project-item a, .publication-item a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        .project-item a:hover, .publication-item a:hover {
+            text-decoration: underline;
+        }
+        .tech-stack {
+            font-style: italic;
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        /* --- 页脚 --- */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        /* --- 响应式设计 --- */
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                padding: 20px;
+                border-radius: 0;
+                box-shadow: none;
+            }
+            header h1 {
+                font-size: 2em;
+            }
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1> CuiZhiyang </h1>
+            <p>
+                HITSZ | Computer Science | Master
+            </p>
+            <div class="links">
+                <a href="https://github.com/YoungwangZj" target="_blank">GitHub</a>
+                <a href="mailto:25s151081@stu.hit.edu.cn">Email</a>
+                </div>
+        </header>
+
+        <nav>
+            <a href="#about">关于我</a>
+            <a href="#interests">研究兴趣</a>
+            <a href="#projects">项目经历</a>
+            <a href="#publications">论文发表</a>
+            <a href="#education">教育背景</a>
+        </nav>
+
+        <section id="about">
+            <h2>👋 关于我 (About Me)</h2>
+            <p>
+                你好！我是 崔志阳，HITSZ 计算机科学与技术专业的一年级硕士研究生。
+            </p>
+            <p>
+                我目前的研究兴趣主要集中在计算机视觉，对抗攻击。我热衷于探索3D点云对抗攻击
+                、多模态特征融合、轨迹预测，并希望通过我的研究解决有价值的实际问题。
+            </p>
+        </section>
+
+        <section id="interests">
+            <h2>🔬 研究兴趣 (Research Interests)</h2>
+            <ul>
+                <li>研究兴趣一，深度学习</li>
+                <li>研究兴趣二，自动驾驶感知</li>
+                <li>研究兴趣三，轨迹预测</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>💻 主要项目 (Projects)</h2>
+            
+            <div class="project-item">
+                <p>暂无，我会努力的</p>
+            </div>
+        </section>
+
+        <section id="publications">
+            <h2>📄 论文发表 (Publications)</h2>
+            <p>作为研一新生，我正在积极努力，期待不久后能在这里分享我的研究成果！</p>
+            
+            </section>
+
+        <section id="education">
+            <h2>🎓 教育背景 (Education)</h2>
+            <ul>
+                <li>
+                    <strong>哈尔滨工业大学（深圳） (HITSZ)</strong>, 2025 - 至今
+                    <br><em>计算机科学与技术, 硕士</em>
+                </li>
+                <li>
+                    <strong>哈尔滨工业大学</strong>, 2021 - 2025
+                    <br><em>数据科学与大数据技术, 学士</em>
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 崔志阳. <br>
+               使用 GitHub Pages 搭建。</p>
+        </footer>
+
+    </div> </body>
+</html>
